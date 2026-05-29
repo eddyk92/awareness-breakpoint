@@ -1,0 +1,21 @@
+# Data files (too large for GitHub)
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+.venv
+venv/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Outputs (figures etc. — regenerable)
+outputs/figures/*.png
+outputs/figures/*.jpg
