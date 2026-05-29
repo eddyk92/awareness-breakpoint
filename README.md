@@ -8,6 +8,22 @@ reduce conversions rather than improve them.
 
 ---
 
+## Methodology: AI-Powered Data Simulation
+
+**This analysis uses synthetically generated data created with Claude to model realistic marketing behavior.**
+
+Rather than relying on limited historical data, this simulation:
+- Generated 1.1M realistic user-brand-day records
+- Modeled memory decay using exponential functions (realistic forgetting curves)
+- Simulated fatigue accumulation with channel and user-specific sensitivity
+- Created probabilistic outcomes based on memory, fatigue, and user preferences
+- No creative rotation (worst-case scenario for ad fatigue)
+
+**Important:** This models a campaign with no creative variation. Real campaigns perform 
+better with ad rotation. Findings show the upper bound of fatigue risk.
+
+---
+
 ## Key Findings
 
 ### Finding 1: The Breakpoint is Real
